@@ -97,3 +97,8 @@ The application uses a custom logging middleware that:
 - Persists logs in localStorage
 - Tracks session information
 - Provides structured logging with timestamps
+
+
+SCREENSHOTS:
+<img width="1128" height="491" alt="image" src="https://github.com/user-attachments/assets/71306ffc-a3ad-4a87-9091-b7466bf71171" />
+<img width="1049" height="538" alt="image" src="https://github.com/user-attachments/assets/084be7ca-6e7f-45c1-9584-2b0634b83386" />
